@@ -55,6 +55,10 @@ A relational database management system developed using MySQL to streamline gym 
 
 The database implements one-to-one, one-to-many, and many-to-many relationships, including mandatory and optional participation.
 
+### Entity-Relationship Diagram
+
+![Gym Management System ERD](Gym_Management_ERD.png)
+
 ## Getting Started
 
 1. Install MySQL Server and MySQL Workbench.
